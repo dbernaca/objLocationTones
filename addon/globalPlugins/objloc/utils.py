@@ -230,6 +230,52 @@ def willEnterText (gesture, obj=None):
     name = gesture.mainKeyName
     return len(name)==1 or name=="space" or name=="tab" or name=="delete" or name=="backspace" or name=="plus"
 
+def getParentalObject (obj, expected, stop=(), depth=8):
+    """
+    Walks backward through parents of `obj` until the parent's role is in `expected` sequence or role is in `stop` sequence, `depth` is exceeded or parent itself is None.
+    Returns the found parent object, even if it is None.
+    None is also returned if `depth` is consumed without finding the matching parent or if role is in `stop` sequence.
+    """
+    if not obj:
+        return
+    obj = obj.parent
+    while obj and depth!=0:
+        try:
+            r = obj.role
+        except:
+            return
+        if r in expected:
+            return obj
+        if r in stop:
+            return
+        depth -= 1
+        obj = obj.parent
+
+def getParentalObjectCmp (obj, key=lambda obj: obj!=None, depth=8):
+    """
+    Walks backward through parents of `obj` until the function in `key` evaluates to False or None, `depth` is exceeded or parent itself is None.
+    Returns the found parent object, even if it is None.
+    None is also returned if `depth` is consumed without finding the matching parent.
+    The matching is done through the function given by `key` which receives each parent obj as the `obj` argument.
+    When it returns False or None the search is ended.
+    If `key` returns False, the current obj is returned. If it returned None, None is returned.
+    Note that defaulting args cause the function to always return None,
+    so, without proper `key` function it is only a loss of time.
+    """
+    if not obj:
+        return
+    obj = obj.parent
+    check = None
+    while obj and depth!=0:
+        check = key(obj)
+        if not check:
+            break
+        depth -= 1
+        obj = obj.parent
+    if check is None or check is True:
+        return
+    return obj
+
 __all__.end()
 
 class Display:
@@ -249,17 +295,19 @@ class Display:
         return self.size
 
 class DisplayLayout:
-    __slots__ = ("primary", "getPrimaryDisplaySize", "__weakref__")
+    __slots__ = ("primary", "getPrimaryDisplaySize", "primaryDisplaySize", "__weakref__")
     DISPLAY_CHANGE = WindowMessage.DISPLAY_CHANGE
     def __init__ (self):
         self.primary = pd = Display(*getDesktopObject().location)
         pd.primary = True
         self.getPrimaryDisplaySize = pd.getSize
+        self.primaryDisplaySize = pd.size
 
     def refresh (self):
         pd = self.primary
         pd.__init__(*getDesktopObject().location)
         pd.primary = True
+        self.primaryDisplaySize = pd.size
 
     def _handleWindowMessage (self, msg, wParam=None, lParam=None):
         if msg==self.DISPLAY_CHANGE:

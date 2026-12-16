@@ -1,22 +1,23 @@
 # Arabic translations for Object Location Tones.
-# Copyright (C) 2026 Perplexity supervised by Dalen
+# Copyright (C) 2026 Perplexity supervised by Dalen, reviewed and corrected by Marwan Khoury
 # Under GPL v2
-
 msgid ""
 msgstr ""
 "Project-Id-Version: objLocTones 26.2.0\n"
 "Report-Msgid-Bugs-To: nvda-translations@groups.io\n"
 "POT-Creation-Date: 2026-12-06 17:54+0100\n"
-"PO-Revision-Date: 2026-12-06 18:30+0100\n"
-"Last-Translator: Perplexity\n"
-"Language: ar\n"
+"PO-Revision-Date: 2026-12-15 21:56+0100\n"
+"First-Translator: Perplexity\n"
+"Last-Translator: Marwan Khoury\n"
 "Language-Team: Arabic\n"
-"Plural-Forms: nplurals=6; plural=(n==0 ? 0 : n==1 ? 1 : n==2 ? 2 : "
-"n%100>=3 && n%100<=10 ? 3 : n%100>=11 ? 4 : 5);\n"
+"Language: ar\n"
 "MIME-Version: 1.0\n"
-"Content-Type: text/plain; charset=utf-8\n"
+"Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=6; plural=(n==0 ? 0 : n==1 ? 1 : n==2 ? 2 : n%100>=3 && n%100<=10 ? 3 : "
+"n%100>=11 ? 4 : 5);\n"
 "Generated-By: Babel 2.18.0\n"
+"X-Generator: Poedit 3.10\n"
 
 #. Translators: Summary/title for this add-on, to be shown on installation
 #. and in add-on information found in the add-on store.
@@ -33,7 +34,7 @@ msgid ""
 "Announce location of objects via tones.\n"
 "This add-on brings positional audio capabilities to NVDA screen reader."
 msgstr ""
-"الإعلان عن مواضع الكائنات عبر النغمات.\n"
+"الإعلان عن مواضع العناصر عبر النغمات.\n"
 "تضيف هذه الإضافة إمكانات الصوت الموضعي إلى قارئ الشاشة NVDA."
 
 #. Translators: What's new in this version of the add-on, shown in the add-on
@@ -41,29 +42,24 @@ msgstr ""
 #: addon.toml:30
 msgid ""
 "* NVDA 2026.2 compatibility\n"
-"* New feature: Choose location presentation mode (Lets you choose object "
-"detection during navigation and position within the object that is "
-"announced via tone)\n"
-"* New feature: Mouse monitoring reference point that uses navigator "
-"object\n"
+"* New feature: Choose location presentation mode (Lets you choose object detection during "
+"navigation and position within the object that is announced via tone)\n"
+"* New feature: Mouse monitoring reference point that uses navigator object\n"
 "* New feature: Enable/disable the mouse monitoring stop message\n"
-"* New feature: Enable/disable reporting caret location only at tabs and "
-"spaces\n"
+"* New feature: Enable/disable reporting caret location only at tabs and spaces\n"
 "* New feature: Use a gesture to reset MIDI output\n"
 "* Added translations for Croatian, Italian and Spanish\n"
 "---\n"
-"Please read more about each of the new features in readme to understand "
-"better how they work.\n"
+"Please read more about each of the new features in readme to understand better how they work.\n"
 "---\n"
 "* Some more microoptimization in effectiveness\n"
-"* Some bug fixes that didn't affect the previous versions of the add-on, "
-"but would have in future versions"
+"* Some bug fixes that didn't affect the previous versions of the add-on, but would have in "
+"future versions"
 msgstr ""
 
 #. Input gestures dialog category label for objLocTones.
 #. A category name in the NVDA settings dialog
-#: addon/globalPlugins/objloc/UIStrings.py:24
-#: addon/globalPlugins/objloc/UIStrings.py:104
+#: addon/globalPlugins/objloc/UIStrings.py:24 addon/globalPlugins/objloc/UIStrings.py:104
 msgid "Positional tones"
 msgstr "النغمات الموضعية"
 
@@ -71,57 +67,56 @@ msgstr "النغمات الموضعية"
 #. dialog
 #: addon/globalPlugins/objloc/UIStrings.py:27
 msgid "Reports outline of a current object via positional tones"
-msgstr "يعلن عن حدود الكائن الحالي عبر النغمات الموضعية"
+msgstr "إعلان حدود العنصر الحالي عبر النغمات الموضعية"
 
 #. Parent object outline report gesture description in the input gesture dialog
 #: addon/globalPlugins/objloc/UIStrings.py:30
 msgid "Reports outline of a parent of the current object via positional tones"
-msgstr "يعلن عن حدود الكائن الأصل للكائن الحالي عبر النغمات الموضعية"
+msgstr "إعلان حدود العنصر الأصل للعنصر الحالي عبر النغمات الموضعية"
 
 #. The toggle mouse location monitoring gesture description in the input
 #. gesture dialog
 #: addon/globalPlugins/objloc/UIStrings.py:33
 msgid ""
-"Toggles a mouse cursor position in relation to reference point location "
-"reporting via positional tones"
-msgstr "يشغّل أو يوقف الإعلان عن موضع مؤشر الفأرة بالنسبة إلى النقطة المرجعية عبر النغمات الموضعية"
+"Toggles a mouse cursor position in relation to reference point location reporting via positional "
+"tones"
+msgstr ""
+"تشغيل أو إيقاف الإعلان عن موضع مؤشر الفأرة بالنسبة إلى النقطة المرجعية عبر النغمات الموضعية"
 
 #. Input dialog gesture description for on request of mouse cursor location
 #: addon/globalPlugins/objloc/UIStrings.py:36
 msgid "Plays a positional tone for a mouse cursor"
-msgstr "يشغّل نغمة موضعية لمؤشر الفأرة"
+msgstr "تشغيل نغمة موضعية لمؤشر الفأرة"
 
 #. The gesture description for on request object location in the input gesture
 #. dialog
 #: addon/globalPlugins/objloc/UIStrings.py:39
 msgid "Plays a positional tone for a current object"
-msgstr "يشغّل نغمة موضعية للكائن الحالي"
+msgstr "تشغيل نغمة موضعية للعنصر الحالي"
 
 #. The Object Location Tones toggle gesture description in the input gesture
 #. dialog
 #: addon/globalPlugins/objloc/UIStrings.py:42
-msgid ""
-"Toggles automatic auditory description of object locations via positional"
-" tones"
-msgstr "يشغّل أو يوقف الوصف السمعي التلقائي لمواضع الكائنات عبر النغمات الموضعية"
+msgid "Toggles automatic auditory description of object locations via positional tones"
+msgstr "تشغيل أو إيقاف الوصف السمعي التلقائي لمواضع العناصر عبر النغمات الموضعية"
 
 #. The Object Location Tones toggle of caret reporting gesture description in
 #. the input gesture dialog
 #: addon/globalPlugins/objloc/UIStrings.py:45
 msgid "Toggles caret location reporting via positional tones"
-msgstr "يشغّل أو يوقف الإعلان عن موضع مؤشر التحرير عبر النغمات الموضعية"
+msgstr "تشغيل أو إيقاف الإعلان عن موضع مؤشر التحرير عبر النغمات الموضعية"
 
 #. Description for cycling through caret reporting modes in the input gesture
 #. dialog
 #: addon/globalPlugins/objloc/UIStrings.py:48
 msgid "Cycles through caret reporting modes"
-msgstr "ينتقل بين أنماط الإعلان عن موضع مؤشر التحرير"
+msgstr "التنقل بين أنماط الإعلان عن موضع مؤشر التحرير"
 
 #. ui.message() when fetching parent object for positional audio and there is
 #. no parent to fetch
 #: addon/globalPlugins/objloc/UIStrings.py:51
 msgid "Parent object not available"
-msgstr "الكائن الأصل غير متاح"
+msgstr "أصل العنصر غير متاح"
 
 #. ui.message() in reporting parent outline script
 #. The message is dynamic and thus only partially translatable
@@ -148,19 +143,19 @@ msgstr "الموضع غير متاح"
 #. is already at the position of the focused object
 #: addon/globalPlugins/objloc/UIStrings.py:69
 msgid "Mouse already there"
-msgstr "الفأرة هنا بالفعل"
+msgstr "الفأرة في هذا الموضع"
 
 #. ui.message() when user cancels the mouse monitoring by triggering the script
 #. via gesture
 #: addon/globalPlugins/objloc/UIStrings.py:72
 msgid "Mouse location monitoring cancelled"
-msgstr "أُلغيت مراقبة موضع الفأرة"
+msgstr "تم إلغاء مراقبة موضع الفأرة"
 
 #. ui.message() when the mouse monitoring stops automatically after the mouse
 #. is stationary for too long
 #: addon/globalPlugins/objloc/UIStrings.py:75
 msgid "Mouse location monitoring stopped"
-msgstr "توقفت مراقبة موضع الفأرة"
+msgstr "تم إيقاف مراقبة موضع الفأرة"
 
 #. ui.message() during the mouse monitoring when the mouse enters the focused
 #. object area
@@ -190,7 +185,7 @@ msgstr "النغمات الموضعية مفعّلة"
 #. ui.message() when positional tones are switched off via gesture
 #: addon/globalPlugins/objloc/UIStrings.py:92
 msgid "Positional tones off"
-msgstr "النغمات الموضعية معطّلة"
+msgstr "النغمات الموضعية غير مفعّلة"
 
 #. ui.message() when positional tones for a caret are switched on via gesture
 #: addon/globalPlugins/objloc/UIStrings.py:95
@@ -200,12 +195,12 @@ msgstr "الإعلان عن موضع مؤشر التحرير مفعّل"
 #. ui.message() when positional tones for a caret are switched off via gesture
 #: addon/globalPlugins/objloc/UIStrings.py:98
 msgid "Caret location reporting off"
-msgstr "الإعلان عن موضع مؤشر التحرير معطّل"
+msgstr "الإعلان عن موضع مؤشر التحرير غير مفعّل"
 
 #. Checkbox in settings panel
 #: addon/globalPlugins/objloc/UIStrings.py:107
 msgid "Play positional tones during object navigation"
-msgstr "تشغيل النغمات الموضعية أثناء التنقل بين الكائنات"
+msgstr "تشغيل النغمات الموضعية أثناء التنقل بين العناصر"
 
 #. Integer input via text editable in settings panel
 #: addon/globalPlugins/objloc/UIStrings.py:110
@@ -220,12 +215,12 @@ msgstr "هامش التسامح في مطابقة موضع مؤشر الفأرة
 #. Floating point input via text editable in settings panel
 #: addon/globalPlugins/objloc/UIStrings.py:116
 msgid "Turn off mouse monitoring automatically after (sec):"
-msgstr "إيقاف مراقبة الفأرة تلقائيا بعد (بالثواني):"
+msgstr "إيقاف مراقبة الفأرة تلقائيًا بعد (بالثواني):"
 
 #. Checkbox in settings panel
 #: addon/globalPlugins/objloc/UIStrings.py:119
 msgid "Start mouse location monitoring automatically"
-msgstr "بدء مراقبة موضع الفأرة تلقائيا"
+msgstr "بدء مراقبة موضع الفأرة تلقائيًا"
 
 #. Slider in settings panel
 #: addon/globalPlugins/objloc/UIStrings.py:122
@@ -286,7 +281,7 @@ msgstr "الأسطر والأعمدة"
 #. cycle through caret reporting modes
 #: addon/globalPlugins/objloc/UIStrings.py:156
 msgid "None"
-msgstr "لا يوجد"
+msgstr "لا شيء"
 
 #. Label in settings panel for the mouse monitoring second tone
 #. Label for wx.Choice() element in settings panel
@@ -298,14 +293,14 @@ msgstr "النقطة المرجعية لمراقبة الفأرة:"
 #. A choice item in settings panel
 #: addon/globalPlugins/objloc/UIStrings.py:169
 msgid "Focused object's location"
-msgstr "موضع كائن التركيز"
+msgstr "موضع العنصر المُركَّز عليه"
 
 #. Mouse reference point will be the navigator object's location (new in
 #. 2026.2)
 #. A choice item in settings panel
 #: addon/globalPlugins/objloc/UIStrings.py:173
 msgid "Navigator object's location"
-msgstr "موضع كائن التنقل"
+msgstr "موضع عنصر التنقل"
 
 #. Mouse reference point: Top Left of the Window
 #. A choice item in settings panel
@@ -392,8 +387,7 @@ msgstr "تحذير..."
 #: addon/globalPlugins/objloc/UIStrings.py:236
 msgid ""
 "This option is still in experimental stage.\n"
-"Please consult the add-on's documentation regarding it before its "
-"activation.\n"
+"Please consult the add-on's documentation regarding it before its activation.\n"
 "\n"
 "Do you want to activate it now?"
 msgstr ""
@@ -404,9 +398,7 @@ msgstr ""
 
 #. Checkbox in settings panel
 #: addon/globalPlugins/objloc/UIStrings.py:241
-msgid ""
-"Play positional tones for cell locations when Easy Table Navigator layer "
-"is on"
+msgid "Play positional tones for cell locations when Easy Table Navigator layer is on"
 msgstr "تشغيل النغمات الموضعية لمواضع الخلايا عند تفعيل طبقة Easy Table Navigator"
 
 #. Label of wx.Choice() element in settings panel
@@ -428,45 +420,44 @@ msgstr "نمط عرض الموضع:"
 #. A choice item in settings panel (default behaviour)
 #: addon/globalPlugins/objloc/UIStrings.py:261
 msgid "Centroid of a navigator object"
-msgstr "مركز كائن التنقل"
+msgstr "مركز عنصر التنقل"
 
 #. A choice item in settings panel
 #: addon/globalPlugins/objloc/UIStrings.py:264
 msgid "Left border of a navigator object"
-msgstr "الحد الأيسر لكائن التنقل"
+msgstr "الحد الأيسر لعنصر التنقل"
 
 #. A choice item in settings panel
 #: addon/globalPlugins/objloc/UIStrings.py:267
 msgid "Right border of a navigator object"
-msgstr "الحد الأيمن لكائن التنقل"
+msgstr "الحد الأيمن لعنصر التنقل"
 
 #. A choice item in settings panel
 #: addon/globalPlugins/objloc/UIStrings.py:270
 msgid "Centroid of a focused object"
-msgstr "مركز كائن التركيز"
+msgstr "مركز العنصر المُركَّز عليه"
 
 #. A choice item in settings panel
 #: addon/globalPlugins/objloc/UIStrings.py:273
 msgid "Left border of a focused object"
-msgstr "الحد الأيسر لكائن التركيز"
+msgstr "الحد الأيسر للعنصر المُركَّز عليه"
 
 #. A choice item in settings panel
 #: addon/globalPlugins/objloc/UIStrings.py:276
 msgid "Right border of a focused object"
-msgstr "الحد الأيمن لكائن التركيز"
+msgstr "الحد الأيمن للعنصر المُركَّز عليه"
 
 #. Checkbox in settings panel
 #: addon/globalPlugins/objloc/UIStrings.py:284
 msgid "Announce natural end of mouse monitoring"
-msgstr "الإعلان عن توقف مراقبة الفأرة تلقائيا"
+msgstr "الإعلان عن توقف مراقبة الفأرة تلقائيًا"
 
 #. Description for MIDI reset option in input gesture dialog
 #: addon/globalPlugins/objloc/UIStrings.py:287
 msgid "Resets MIDI output"
-msgstr "يعيد ضبط خرج MIDI"
+msgstr "إعادة ضبط مخرج MIDI"
 
 #. Checkbox label in caret group of settings panel
 #: addon/globalPlugins/objloc/UIStrings.py:290
 msgid "Report caret location only at tabs and spaces"
 msgstr "الإعلان عن موضع مؤشر التحرير عند علامات الجدولة والمسافات فقط"
-

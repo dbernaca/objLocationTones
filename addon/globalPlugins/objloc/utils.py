@@ -79,12 +79,11 @@ def getCaretPos (obj=None):
         raise LocationError("Location unavailable")
 
 def getCharacterAtCaret ():
-    if isTypingProtected():
-        return "*"
     try:
         info = getCaretTextInfo().copy()
         info.expand(UNIT_CHARACTER)
-        return info.text
+        ch = info.text
+        return  "*" if isTypingProtected() and ch else ch
     except (RuntimeError, NotImplementedError):
         return ""
 
